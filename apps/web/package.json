@@ -24,7 +24,7 @@
     "framer-motion": "^12.35.2",
     "graphql": "^16.13.1",
     "lucide-react": "^0.525.0",
-    "next": "^15.4.2",
+    "next": "^15.5.29",
     "next-intl": "^4.8.3",
     "payload": "^3.79.1",
     "react": "^19.1.0",
